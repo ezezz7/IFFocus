@@ -2,6 +2,7 @@
   "expo": {
     "name": "TCCBlocker",
     "slug": "TCCBlocker",
+    "scheme": "tccblocker",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,10 +21,29 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.ezezz.TCCBlocker",
+      "permissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.PACKAGE_USAGE_STATS"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8994e2cd-ad98-4c9d-9c05-f8b48bd3f3d9"
+      }
+    },
+    "plugins": [
+      [
+        "react-native-permissions",
+        {
+          "iosPermissions": []
+        }
+      ],
+      "./plugins/withAndroidManifestService.js"
+    ]
   }
 }
